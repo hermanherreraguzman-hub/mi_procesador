@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+venv*/
+.env
+.venv
+
+# Logs
+*.log
+procesador.log
+
+# Datos procesados
+entrada/*.csv
+entrada/*.xlsx
+entrada/*.json
+salida/
+procesados/
+
+# Archivos de configuración locales
+config.local.yaml
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

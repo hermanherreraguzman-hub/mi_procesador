@@ -1,0 +1,24 @@
+directories:
+  input: "./entrada"
+  output: "./salida"
+  processed: "./procesados"
+
+supported_extensions:
+  - ".csv"
+  - ".xlsx"
+  - ".xls"
+  - ".json"
+  - ".txt"
+
+processing:
+  output_format: "csv"        
+  add_timestamp: true
+  remove_duplicates: true
+  sort_by_first_column: true
+  timestamp_column_name: "fecha_procesamiento"
+
+logging:
+  level: "INFO"
+  file: "procesador.log"
+  max_bytes: 10485760
+  backup_count: 5
